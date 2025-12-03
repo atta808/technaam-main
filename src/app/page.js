@@ -68,21 +68,32 @@ export default function Home() {
             Digital Identity to AI-Driven Business Automation.
           </motion.p>
 
-          <motion.div
+          {/* Linked Buttons */}
+          <motion.div 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
             className="flex flex-col md:flex-row gap-4 justify-center"
           >
-            <button className="px-8 py-4 bg-indigo-600 rounded-full font-bold text-lg hover:bg-indigo-500 transition-all flex items-center justify-center gap-2 group">
+            {/* Button 1: Goes to the App Login/Home */}
+            <a 
+              href="https://card.technaam.com" 
+              target="_blank" 
+              className="px-8 py-4 bg-indigo-600 rounded-full font-bold text-lg hover:bg-indigo-500 transition-all flex items-center justify-center gap-2 group text-white"
+            >
               Explore Our Apps
               <ArrowRight className="group-hover:translate-x-1 transition-transform" />
-            </button>
-            <button className="px-8 py-4 bg-white/5 border border-white/10 rounded-full font-bold text-lg hover:bg-white/10 transition-all">
+            </a>
+
+            {/* Button 2: Goes to YOUR Live Card as a Demo */}
+            <a 
+              href="https://card.technaam.com/card/923226616029" 
+              target="_blank" 
+              className="px-8 py-4 bg-white/5 border border-white/10 rounded-full font-bold text-lg hover:bg-white/10 transition-all flex items-center justify-center text-white"
+            >
               View Demo
-            </button>
+            </a>
           </motion.div>
-        </div>
 
         {/* 3. FEATURE GRID */}
         <div className="max-w-7xl mx-auto grid md:grid-cols-3 gap-6 mt-32">
